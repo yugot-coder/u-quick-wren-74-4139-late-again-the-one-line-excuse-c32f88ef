@@ -5,6 +5,13 @@ under 140 characters -- to /output/entry.txt.
 
 Stdlib only: no third-party imports, no network, no randomness.
 The text is fixed, so every run writes byte-identical output.
+
+Why this line works: the joke has two beats — first the absurd image
+(a goat eating car keys), then the reversal, where the goat stares back
+as if the human is the unreasonable one. The second beat is what lifts
+it above a random animal excuse: the goat has an attitude, and the
+speaker is suddenly on trial. Specific, fresh, and still something a
+real person could say with a straight face.
 """
 
 import os
